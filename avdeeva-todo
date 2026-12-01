@@ -88,6 +88,7 @@ case ${1:-} in
     '') [[ $# == 0 ]] && interactive ;;
     add) [[ $# == 2 ]] && add_task "$2" ;;
     list) [[ $# == 1 ]] && list_tasks ;;
+    count) [[ $# == 1 ]] && list_group 0 | wc -l ;;
     done) [[ $# == 2 ]] && complete_task "$2" ;;
-    *) printf 'Usage: avdeeva-todo [add TEXT | list | done ID]\n' >&2; exit 2 ;;
+    *) printf 'Usage: avdeeva-todo [add TEXT | list | done ID | count]\n' >&2; exit 2 ;;
 esac

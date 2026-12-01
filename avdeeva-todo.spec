@@ -1,6 +1,6 @@
 Name: avdeeva-todo
-Version: 1.0
-Release: alt1
+Version: 1.1
+Release: alt2
 Summary: Task list for the terminal
 License: MIT
 Group: Office
@@ -18,5 +18,8 @@ install -D -m755 %SOURCE0 %buildroot%_bindir/%name
 %_bindir/%name
 
 %changelog
+* Tue Dec 01 2026 Avdeeva <avdeeva@altlinux.org> 1.1-alt2
+- Add pending task count.
+
 * Fri Nov 13 2026 Avdeeva <avdeeva@altlinux.org> 1.0-alt1
 - Initial package.
